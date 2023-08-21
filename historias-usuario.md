@@ -3,7 +3,8 @@
 Código | Nombre | Descripción | Responsable
 -- | -- | -- | --
 HU001 | Acceder a “En Forma” | Como entrenador, quiero acceder a la aplicación “En Forma” para poder distinguir el logotipo, descripción y las personas a las cuales estoy entrenando.Esta HU es necesaria porque puedo comprobar la información inicial en el sistema. | @usuario
-HU002 | <<Nombre>> | <<Descripción>> | @usuario
+HU002 | Crear persona | Como entrenador, quiero crear la información de una persona para que pueda iniciar su entrenamiento. 
+Esta HU es necesaria porque da inicio a una persona en el sistema. | @usuario
 HU003 | <<Nombre>> | <<Descripción>> | @usuario
 HU004 | <<Nombre>> | <<Descripción>> | @usuario
 HU005 | <<Nombre>> | <<Descripción>> | @usuario
