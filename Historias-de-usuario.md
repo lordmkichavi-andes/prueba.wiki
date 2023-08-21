@@ -8,7 +8,7 @@ HU003 | Editar entrenamiento | Como entrenador, quiero editar un entrenamiento p
 HU004 | Listar ejercicios | Como entrenador, quiero dejar de entrenar a una persona para que no aparezca en el listado de Personas que estoy entrenando. Esta HU es necesaria porque me permite enfocarme en otras personas en el sistema. | @usuario
 HU005 | Dejar de entrenar persona | Como entrenador, quiero dejar de entrenar a una persona para que no aparezca en el listado de Personas que estoy entrenando. Esta HU es necesaria porque me permite enfocarme en otras personas en el sistema. | @usuario
 HU006 | Registrar Ejercicio | Como entrenador, quiero registrar un ejercicio para aumentar la información de los ejercicios. Esta HU es necesaria porque permite tener una mayor variedad de ejercicios en el sistema. | @usuario
-HU007 | <<Nombre>> | <<Descripción>> | @usuario
-HU008 | <<Nombre>> | <<Descripción>> | @usuario
+HU007 | Editar ejercicio | Como entrenador, quiero editar un ejercicio para poder corregir la información establecida. Esta HU es necesaria porque me permite actualizar un ejercicio en el sistema. | @usuario
+HU008 | Generar informe consumo calorico | "Como entrenador, quiero obtener información detallada de una persona para verificar su entrenamiento. Esta HU es necesaria porque permite evaluar el entrenamiento de una persona." | @usuario
 
 <br class="Apple-interchange-newline">
