@@ -3,12 +3,12 @@
 Código | Nombre | Descripción | Responsable
 -- | -- | -- | --
 [HU001](HU001) | Acceder a “En Forma” | Como entrenador, quiero acceder a la aplicación “En Forma” para poder distinguir el logotipo, descripción y las personas a las cuales estoy entrenando. Esta HU es necesaria porque puedo comprobar la información inicial en el sistema. | @usuario
-HU002 | Crear persona | Como entrenador, quiero crear la información de una persona para que pueda iniciar su entrenamiento.Esta HU es necesaria porque da inicio a una persona en el sistema. | @usuario
-HU003 | Editar entrenamiento | Como entrenador, quiero editar un entrenamiento para actualizar o corregir la información de una persona seleccionada. Esta HU es necesaria porque me permite conocer los ejercicios que componen el entrenamiento de una persona en el sistema. | @usuario
-HU004 | Listar ejercicios | Como entrenador, quiero dejar de entrenar a una persona para que no aparezca en el listado de Personas que estoy entrenando. Esta HU es necesaria porque me permite enfocarme en otras personas en el sistema. | @usuario
-HU005 | Dejar de entrenar persona | Como entrenador, quiero dejar de entrenar a una persona para que no aparezca en el listado de Personas que estoy entrenando. Esta HU es necesaria porque me permite enfocarme en otras personas en el sistema. | @usuario
-HU006 | Registrar Ejercicio | Como entrenador, quiero registrar un ejercicio para aumentar la información de los ejercicios. Esta HU es necesaria porque permite tener una mayor variedad de ejercicios en el sistema. | @usuario
-HU007 | Editar ejercicio | Como entrenador, quiero editar un ejercicio para poder corregir la información establecida. Esta HU es necesaria porque me permite actualizar un ejercicio en el sistema. | @usuario
-HU008 | Generar informe consumo calorico | "Como entrenador, quiero obtener información detallada de una persona para verificar su entrenamiento. Esta HU es necesaria porque permite evaluar el entrenamiento de una persona." | @usuario
+[HU002](HU002) | Crear persona | Como entrenador, quiero crear la información de una persona para que pueda iniciar su entrenamiento.Esta HU es necesaria porque da inicio a una persona en el sistema. | @usuario
+[HU003](HU003) | Editar entrenamiento | Como entrenador, quiero editar un entrenamiento para actualizar o corregir la información de una persona seleccionada. Esta HU es necesaria porque me permite conocer los ejercicios que componen el entrenamiento de una persona en el sistema. | @usuario
+[HU004](HU004) | Listar ejercicios | Como entrenador, quiero dejar de entrenar a una persona para que no aparezca en el listado de Personas que estoy entrenando. Esta HU es necesaria porque me permite enfocarme en otras personas en el sistema. | @usuario
+[HU005](HU005) | Dejar de entrenar persona | Como entrenador, quiero dejar de entrenar a una persona para que no aparezca en el listado de Personas que estoy entrenando. Esta HU es necesaria porque me permite enfocarme en otras personas en el sistema. | @usuario
+[HU006](HU006) | Registrar Ejercicio | Como entrenador, quiero registrar un ejercicio para aumentar la información de los ejercicios. Esta HU es necesaria porque permite tener una mayor variedad de ejercicios en el sistema. | @usuario
+[HU006](HU007) | Editar ejercicio | Como entrenador, quiero editar un ejercicio para poder corregir la información establecida. Esta HU es necesaria porque me permite actualizar un ejercicio en el sistema. | @usuario
+[HU008](HU008) | Generar informe consumo calorico | "Como entrenador, quiero obtener información detallada de una persona para verificar su entrenamiento. Esta HU es necesaria porque permite evaluar el entrenamiento de una persona." | @usuario
 
 <br class="Apple-interchange-newline">
